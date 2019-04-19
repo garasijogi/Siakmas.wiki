@@ -2,5 +2,5 @@
 
 cara menjalankan software ini yaitu dengan meletakkan semua file yg ada di repository ke folder `.../xampp/htdocs`.
 
-struktur halaman wb bisa dijalankan dengan
+aplikasi bisa dijalankan dengan mengetik di browser
 `localhost/<nama_folder>/admin`
