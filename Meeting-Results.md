@@ -13,6 +13,6 @@
 1. Urutan = Jurnal Umum -> Buku Besar -> Neraca Saldo -> Laporan Arus Kas -> Laporan Aktivitas -> Laporan Keuangan -> Laporan Aset Tetap
 
 Gambar:
-1. ![gambar1](https://ibb.co/TmdJ2zn)
-2. ![gambar2](https://ibb.co/km3jHr1)
-3. ![gambar3](https://ibb.co/vHhk2f8)
+1. ![gambar1](https://i.ibb.co/KFSBhCQ/P-20190420-103012-v-HDR-On.jpg)
+2. ![gambar2](https://i.ibb.co/2Z8xnLN/P-20190420-103048-v-HDR-On.jpg)
+3. ![gambar3](https://i.ibb.co/472pBCx/P-20190420-103108-v-HDR-On.jpg)
