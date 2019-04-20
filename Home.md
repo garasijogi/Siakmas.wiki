@@ -1,6 +1,6 @@
 # Sistem-Informasi-Akuntansi-Masjid wiki!
 
-cara menjalankan software ini yaitu dengan meletakkan semua file yg ada di repository ke folder `.../xampp/htdocs`.
+If you want to run this web app, place all of the files from this repository to `.../xampp/htdocs`.
 
-aplikasi bisa dijalankan dengan mengetik di browser
-`localhost/<nama_folder>/admin`
+type this on the address bar in your browser
+`localhost/<nama_folder>/admin` to open admin page.
