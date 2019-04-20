@@ -10,9 +10,9 @@
 2. Validation
 3. View Input
 * Laporan
-Urutan = Jurnal Umum -> Buku Besar -> Neraca Saldo -> Laporan Arus Kas -> Laporan Aktivitas -> Laporan Keuangan -> Laporan Aset Tetap
+1. Urutan = Jurnal Umum -> Buku Besar -> Neraca Saldo -> Laporan Arus Kas -> Laporan Aktivitas -> Laporan Keuangan -> Laporan Aset Tetap
 
 Gambar:
-https://ibb.co/TmdJ2zn
-https://ibb.co/km3jHr1
-https://ibb.co/vHhk2f8
+1. https://ibb.co/TmdJ2zn
+2. https://ibb.co/km3jHr1
+3. https://ibb.co/vHhk2f8
