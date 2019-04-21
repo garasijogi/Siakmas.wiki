@@ -33,7 +33,7 @@
 4. Laporan Aset Tetap
 * Semua yang berhubungan dengan aset tetap (peralatan, menara, bangunan, lahan parkir, tanah, kendaraan)
 
-Gambar:
+### Gambar:
 1. ![gambar1](https://i.ibb.co/KFSBhCQ/P-20190420-103012-v-HDR-On.jpg)
 2. ![gambar2](https://i.ibb.co/2Z8xnLN/P-20190420-103048-v-HDR-On.jpg)
 3. ![gambar3](https://i.ibb.co/472pBCx/P-20190420-103108-v-HDR-On.jpg)
