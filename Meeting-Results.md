@@ -25,13 +25,13 @@
 
 ## Hasil Diskusi
 1. Laporan Arus Kas
-Setiap transaksi yang ada akun kas, nominal kas nya dimasukkan ke laporan ini, sama keterangannya.
+* Setiap transaksi yang ada akun kas, nominal kas nya dimasukkan ke laporan ini, sama keterangannya.
 2. Laporan Aktivitas
-Semua transaksi yang ada akun penerimaan terikat & penerimaan tidak terikat dan akun beban.
+* Semua transaksi yang ada akun penerimaan terikat & penerimaan tidak terikat dan akun beban.
 3. Laporan Posisi Keuangan
-Semua transaksi/akun
+* Semua transaksi/akun
 4. Laporan Aset Tetap
-Semua yang berhubungan dengan aset tetap (peralatan, menara, bangunan, lahan parkir, tanah, kendaraan)
+* Semua yang berhubungan dengan aset tetap (peralatan, menara, bangunan, lahan parkir, tanah, kendaraan)
 
 Gambar:
 1. ![gambar1](https://i.ibb.co/KFSBhCQ/P-20190420-103012-v-HDR-On.jpg)
