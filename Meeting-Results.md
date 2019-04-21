@@ -23,7 +23,7 @@
 * Laporan
 1. Urutan = Jurnal Umum -> Buku Besar -> Neraca Saldo -> Laporan Arus Kas -> Laporan Aktivitas -> Laporan Keuangan -> Laporan Aset Tetap
 
-##Hasil Diskusi
+## Hasil Diskusi
 1. Laporan Arus Kas
 Setiap transaksi yang ada akun kas, nominal kas nya dimasukkan ke laporan ini, sama keterangannya.
 2. Laporan Aktivitas
