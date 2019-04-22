@@ -4,8 +4,8 @@
 1. Penerimaan (penerimaan terikat dan penerimaan tidak terikat)
 2. Pembelian (Aset)
 3. Pembelian (Renovasi dan Pembangunan)
-4. Beban (dengan nama penerima)
-5. Beban (tanpa nama penerima)
+4. Beban1 (dengan nama penerima)
+5. Beban2 (tanpa nama penerima)
 
 # Meeting 2 (20 April 2019)
 ## Hasil Diskusi
